@@ -1,0 +1,21 @@
+{
+  "open_notepad": {
+    "description": "Открыть Блокнот и написать текст",
+    "steps": [
+      {"action": "hotkey", "keys": ["win", "r"]},
+      {"action": "wait", "seconds": 0.5},
+      {"action": "type", "text": "notepad"},
+      {"action": "press", "key": "enter"},
+      {"action": "wait", "seconds": 1.5},
+      {"action": "type", "text": "Привет! Это написал бот автоматизации.\nОн может кликать, печатать и заполнять формы."}
+    ]
+  },
+  "example_click": {
+    "description": "Пример клика по координатам",
+    "steps": [
+      {"action": "click", "x": 500, "y": 400},
+      {"action": "wait", "seconds": 0.5},
+      {"action": "type", "text": "Тестовый клик"}
+    ]
+  }
+}
