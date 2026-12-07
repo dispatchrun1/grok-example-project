@@ -10,6 +10,33 @@
       {"action": "type", "text": "Привет! Это написал бот автоматизации.\nОн может кликать, печатать и заполнять формы."}
     ]
   },
+  "visual_demo": {
+    "description": "Визуальная демонстрация: открывает Paint и рисует прямоугольник",
+    "steps": [
+      {"action": "hotkey", "keys": ["win", "r"]},
+      {"action": "wait", "seconds": 0.7},
+      {"action": "type", "text": "mspaint"},
+      {"action": "press", "key": "enter"},
+      {"action": "wait", "seconds": 2.5},
+      {"action": "click", "x": 300, "y": 250},
+      {"action": "wait", "seconds": 0.3},
+      {"action": "move", "x": 300, "y": 250},
+      {"action": "wait", "seconds": 0.2},
+      {"action": "click", "x": 300, "y": 250, "button": "left"},
+      {"action": "wait", "seconds": 0.2},
+      {"action": "move", "x": 550, "y": 250},
+      {"action": "wait", "seconds": 0.3},
+      {"action": "move", "x": 550, "y": 450},
+      {"action": "wait", "seconds": 0.3},
+      {"action": "move", "x": 300, "y": 450},
+      {"action": "wait", "seconds": 0.3},
+      {"action": "move", "x": 300, "y": 250},
+      {"action": "wait", "seconds": 0.5},
+      {"action": "click", "x": 400, "y": 340},
+      {"action": "wait", "seconds": 0.5},
+      {"action": "type", "text": "Бот работает!"}
+    ]
+  },
   "example_click": {
     "description": "Пример клика по координатам",
     "steps": [
